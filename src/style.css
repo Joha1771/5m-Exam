@@ -58,3 +58,7 @@
 .infoContent{
   @apply flex justify-between max-w-[450px] items-center gap-[10px]
 }
+
+.no-scroll{
+  @apply h-screen overflow-hidden;
+}
