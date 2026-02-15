@@ -24,6 +24,19 @@ menuBtnElement.addEventListener("click", () => {
   }
 });
 
+const mobileLinks = document.querySelectorAll("#menu-bar a");
+
+mobileLinks.forEach(link => {
+  link.addEventListener("click", () => {
+    menuInfoElement.classList.add("-translate-x-full");
+
+    menuLine1Element.classList.remove("rotate-45", "translate-y-1.5");
+    menuLine2Element.classList.remove("opacity-0");
+    menuLine3Element.classList.remove("w-[39px]", "-rotate-45", "-translate-y-1.5");
+
+    body.classList.remove("no-scroll");
+  });
+});
 
 async function getInfo() {
   try {
